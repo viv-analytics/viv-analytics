@@ -23,16 +23,11 @@
 
 <br>
 
+
 <div id="badges" align = "center">
   <a href = "https://www.linkedin.com/in/vivian-r-steiger/">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a> 
-  <a href = "https://public.tableau.com/app/profile/viv8803">
-    <img src="https://img.shields.io/badge/Tableau-orange?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau Badge"/>
-  </a> 
-  <a href = "https://twitter.com/viv_analytics">
-    <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
-  </a>
+  </a>  
 </div>
  
 <br>
@@ -40,15 +35,14 @@
 
 <div id="tools" align="center"> 
   <p>
-    <h3>:hammer_and_wrench: Languages and Tools:
+    <h3>:hammer_and_wrench: Toolkit:
     <br>
   </p>
   <img src="https://github.com/devicons/devicon/blob/master/icons/rstudio/rstudio-original.svg" title="RStudio" alt="RStudio" height="60"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/r/r-original.svg" title="R" alt="R" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="postgresql" height="60"/>&nbsp;
-   <img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original.svg" title="Mongodb" alt="Mongodb" height="50"/>&nbsp;
-  <img src="https://user-images.githubusercontent.com/100348646/180220897-cca306a1-5bcb-4f39-8686-e24b9d9a0dbe.png" title="Tableau" alt="Tableau" height="50"/>&nbsp;
-
+  <img src="https://github.com/julianolaurentino/databricks-logo/blob/main/databricks-icon-seeklogo.png" title="Databricks" alt="Databricks" height="60"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="Git" alt="Git" height="60"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/jira/jira-original.svg" title="Jira" alt="Jira" height="60"/>&nbsp;
 <br>
 </div>
 
