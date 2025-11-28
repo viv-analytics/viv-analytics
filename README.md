@@ -38,11 +38,11 @@
     <h3>:hammer_and_wrench: Toolkit:
     <br>
   </p>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/rstudio/rstudio-original.svg" title="RStudio" alt="RStudio" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/r/r-original.svg" title="R" alt="R" height="60"/>&nbsp;
-  <img src="https://github.com/julianolaurentino/databricks-logo/blob/main/databricks-icon-seeklogo.png" title="Databricks" alt="Databricks" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="Git" alt="Git" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/jira/jira-original.svg" title="Jira" alt="Jira" height="60"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/rstudio/rstudio-original.svg" title="RStudio" alt="RStudio" height="30"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/r/r-original.svg" title="R" alt="R" height="30"/>&nbsp;
+  <img src="https://github.com/julianolaurentino/databricks-logo/blob/main/databricks-icon-seeklogo.png" title="Databricks" alt="Databricks" height="30"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="Git" alt="Git" height="30"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/jira/jira-original.svg" title="Jira" alt="Jira" height="30"/>&nbsp;
 <br>
 </div>
 
