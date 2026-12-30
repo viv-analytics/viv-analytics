@@ -6,11 +6,11 @@
 
 <div align="center">
   <h3>About me: </h3>
-  :man_technologist: I'm working as a data scientist
+  :man_technologist: I'm working as a senior data scientist
   <br><br>
   :microscope: Ph.D. in Computational Neuroscience | M.Sc. in Cognitive Psychology and Neuroscience
   <br><br>
-  🔭 I'm focusing on reproducible and responsible Machine Learning approaches to solve quantitive business problems
+  🔭 I'm focusing on reproducible and responsible machine learning approaches to solve quantitive business problems
   <br><br>
   🥅 My goal is to enhance decision-making using data "and" science
 </div>
@@ -24,7 +24,7 @@
 </div>
 
 <br><br>
-
+<!---
 <h3 align="center">:hammer_and_wrench: Toolkit:</h3>
 <p align="center">
   <img src="https://github.com/devicons/devicon/blob/master/icons/rstudio/rstudio-original.svg" height="40" alt="RStudio" />
@@ -50,6 +50,7 @@
 </div>
 
 <br><br>
+---!> 
 
 <!---
   <div id="stats" align="center">
